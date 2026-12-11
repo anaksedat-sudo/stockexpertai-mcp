@@ -89,9 +89,6 @@ See [`.mcp.json`](.mcp.json):
 - "Show the top-ranked dividend stocks."
 - "When does Micron report earnings next?"
 
-## Fair use
-
-
 ## Disclaimer
 
 MoonshotScore is an educational rating, not investment advice and not a buy or sell recommendation. Past performance does not guarantee future results.
