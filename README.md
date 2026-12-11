@@ -91,7 +91,6 @@ See [`.mcp.json`](.mcp.json):
 
 ## Fair use
 
-Please keep usage under 40 requests per minute per client.
 
 ## Disclaimer
 
