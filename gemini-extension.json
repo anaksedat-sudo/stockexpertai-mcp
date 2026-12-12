@@ -1,0 +1,11 @@
+{
+  "name": "stockexpertai-research",
+  "version": "1.0.0",
+  "description": "Stock Expert AI research data for 20,000+ US-listed stocks: MoonshotScore ratings, comparisons, screens and earnings, each with an as-of date and a source link. Educational, not investment advice.",
+  "mcpServers": {
+    "stockexpertai": {
+      "httpUrl": "https://www.stockexpertai.com/mcp/research"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
