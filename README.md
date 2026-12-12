@@ -104,3 +104,8 @@ MoonshotScore is an educational rating, not investment advice and not a buy or s
 ## License
 
 The documentation in this repository is licensed under [CC BY 4.0](LICENSE). The hosted service and its data belong to StockExpertAI LLC; no source code is published.
+
+## Try it
+- Postman public workspace (6 ready requests): https://www.postman.com/aistockexpert-6983578/stock-expert-ai-research-api
+- Gemini CLI: `gemini extensions install https://github.com/anaksedat-sudo/stockexpertai-mcp`
+- Grok Build Directory: https://grok-build.directory/plugins/stock-expert-ai-research
