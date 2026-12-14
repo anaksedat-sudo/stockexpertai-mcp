@@ -109,3 +109,20 @@ The documentation in this repository is licensed under [CC BY 4.0](LICENSE). The
 - Postman public workspace (6 ready requests): https://www.postman.com/aistockexpert-6983578/stock-expert-ai-research-api
 - Gemini CLI: `gemini extensions install https://github.com/anaksedat-sudo/stockexpertai-mcp`
 - Grok Build Directory: https://grok-build.directory/plugins/stock-expert-ai-research
+
+## Cline (VS Code)
+Open Cline → MCP Servers → Remote Servers, or add this to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "stockexpertai-research": {
+      "type": "streamableHttp",
+      "url": "https://www.stockexpertai.com/mcp/research",
+      "disabled": false
+    }
+  }
+}
+```
+
+No API key. Try: "What is Microsoft's MoonshotScore and its weakest pillar?"
